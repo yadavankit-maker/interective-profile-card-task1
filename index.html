@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Developer Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <article class="profile-card" id="profileCard">
+      <!-- Top Controls -->
+      <div class="top-bar">
+        <button class="status-badge available" id="statusToggle" title="Click to toggle status">
+          <span class="dot"></span>
+          <span id="statusText">Open to Internships</span>
+        </button>
+
+        <button class="theme-btn" id="themeToggle" title="Switch Theme">
+          🌙 Dark
+        </button>
+      </div>
+
+      <!-- Avatar & Main Info -->
+      <div class="profile-header">
+        <div class="avatar" id="avatarBox">AY</div>
+        <h1 id="userName">Ankit Yadav</h1>
+        <p class="role" id="userRole">BCA Student & Web Developer</p>
+        <p class="location">📍 Jharkhand, India</p>
+      </div>
+
+      <!-- Editable Bio Section -->
+      <div class="bio-section">
+        <div class="bio-header">
+          <span>About Me</span>
+          <button class="edit-btn" id="editBioBtn">✏️ Edit Bio</button>
+        </div>
+        <p class="bio-text" id="bioText">
+          Building clean web interfaces and practical software utilities using HTML, CSS, JavaScript, and Python.
+        </p>
+
+        <div class="bio-editor hidden" id="bioEditor">
+          <textarea id="bioInput" rows="3"></textarea>
+          <div class="editor-actions">
+            <button class="btn primary" id="saveBioBtn">Save</button>
+            <button class="btn secondary" id="cancelBioBtn">Cancel</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Section -->
+      <div class="skills-section">
+        <span class="section-label">Core Skills (Click to highlight)</span>
+        <div class="skills-list" id="skillsList">
+          <button class="skill-chip" data-skill="HTML5">HTML5</button>
+          <button class="skill-chip" data-skill="CSS3">CSS3</button>
+          <button class="skill-chip" data-skill="JavaScript">JavaScript</button>
+          <button class="skill-chip" data-skill="Python">Python</button>
+          <button class="skill-chip" data-skill="Git & GitHub">Git & GitHub</button>
+        </div>
+        <p class="skill-note" id="skillNote">Select a skill to see focus area.</p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="actions">
+        <button class="btn primary full" id="copyEmailBtn">
+          📋 Copy Email
+        </button>
+        <button class="btn secondary" id="endorseBtn">
+          👍 Endorse <span id="endorseCount">0</span>
+        </button>
+      </div>
+
+      <p class="toast" id="toastMsg" aria-live="polite"></p>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
